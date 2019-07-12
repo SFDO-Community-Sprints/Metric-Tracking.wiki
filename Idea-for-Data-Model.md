@@ -3,4 +3,4 @@ Have three objects:
 * Indicator
 * Results (or outcomes) a junction object for Program and Indicator
 
-![Data Model](Documentation/Capture.PNG)
+![Data Model](SFDO-Sprint-2019-Detroit/Metric-Tracking/Documentation/Capture.PNG)
