@@ -5,3 +5,7 @@ Have three objects:
 
 [[https://github.com/SFDO-Sprint-2019-Detroit/Metric-Tracking/blob/master/Documentation/Capture.PNG]]
 
+This is the data itself with the indicators, program and results showing on the Program object:
+
+[[https://github.com/SFDO-Sprint-2019-Detroit/Metric-Tracking/blob/master/Documentation/tempsnip.png]]
+
